@@ -1,134 +1,90 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muhammad Salman | Full-Stack PHP, Laravel & WordPress Developer</title>
 <meta name="description" content="Senior full-stack web developer with 5+ years in PHP, Laravel, WordPress and WooCommerce. Founder of Patrolix. Available for remote roles and freelance projects.">
 <link rel="icon" href="favicon.ico">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#0b1733;--blue:#2563eb;--sky:#60a5fa;--ink:#111827;--mute:#5b6475;--line:#e5e9f0;--soft:#f6f8fc}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{font:16px/1.65 Inter,system-ui,sans-serif;color:var(--ink);background:#fff}
-h1,h2,h3{font-family:Poppins,Inter,sans-serif;line-height:1.2}
-a{color:inherit;text-decoration:none}
-.w{max-width:1120px;margin:auto;padding:0 22px}
-nav{position:sticky;top:0;z-index:9;background:rgba(11,23,51,.96);color:#fff}
-nav .w{display:flex;align-items:center;justify-content:space-between;min-height:66px;gap:14px;flex-wrap:wrap}
-.logo{font:700 20px Poppins,sans-serif}.logo b{color:var(--sky)}
-.menu{display:flex;gap:24px;font-size:15px;flex-wrap:wrap}.menu a:hover{color:var(--sky)}
-.hero{background:radial-gradient(900px 500px at 85% 0%,#1b4a8f,var(--navy) 65%);color:#fff;padding:76px 0 64px}
-.hg{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
-.pill{display:inline-block;border:1px solid #2f4a80;border-radius:99px;padding:5px 14px;font-size:13px;color:#bfdbfe}
-.pill:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#22c55e;margin-right:8px}
-h1{font-size:clamp(34px,5vw,54px);margin:18px 0 14px}h1 em{font-style:normal;color:var(--sky);display:block}
-.hero p{color:#cbd5e1;max-width:580px;font-size:17px}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-block;padding:12px 22px;border-radius:9px;font-weight:600;font-size:15px;border:1px solid transparent;cursor:pointer}
-.b1{background:var(--blue);color:#fff}.b2{border-color:#3b5488;color:#fff}
-.photo{justify-self:center;width:min(330px,80vw);aspect-ratio:1;border-radius:50%;background:linear-gradient(160deg,#dbeafe,#93c5fd);overflow:hidden;display:flex;align-items:flex-end;border:6px solid rgba(255,255,255,.14)}
-.photo img{width:100%;display:block}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:54px}
-.stats div{border:1px solid #27407a;border-radius:12px;padding:16px;text-align:center;background:rgba(255,255,255,.04)}
-.stats b{display:block;font:700 28px Poppins,sans-serif;color:var(--sky)}.stats span{font-size:13px;color:#cbd5e1}
-section{padding:76px 0}.alt{background:var(--soft)}
-.k{color:var(--blue);font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
-h2{font-size:clamp(26px,3.4vw,36px);margin:6px 0 28px}
-.two{display:grid;grid-template-columns:1.25fr 1fr;gap:34px;align-items:start}
-.two p{color:var(--mute);margin-bottom:14px}
-.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
-.box h3{font-size:17px;margin-bottom:12px}
-ul{padding-left:20px;color:var(--mute)}li{margin:6px 0}li strong{color:var(--ink)}
-.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}.chips i{font-style:normal;font-size:14px;background:#eef4ff;color:#1e40af;border-radius:7px;padding:5px 11px}
-.job{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:12px;padding:24px;margin-bottom:18px}
-.job h3{font-size:19px}.when{color:var(--blue);font-weight:600;font-size:14px;margin:4px 0 10px}
-.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.2s}
-.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(11,23,51,.12)}
-.card img{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top;display:block;border-bottom:1px solid var(--line)}
-.cb{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}.tag{font-size:12px;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:.06em}
-.cb h3{font-size:18px}.cb p{color:var(--mute);font-size:14px;flex:1}.more{color:var(--blue);font-weight:600;font-size:14px}
-.main{grid-column:span 2;grid-row:span 1}
-.links{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.links a{display:flex;justify-content:space-between;gap:8px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:13px 16px;font-size:14px;font-weight:500}
-.links a:hover{border-color:var(--blue);color:var(--blue)}
-.contact{background:var(--navy);color:#fff}.contact .k{color:var(--sky)}.contact p,.contact li{color:#cbd5e1}
-.contact ul{list-style:none;padding:0;margin:18px 0}.contact a:hover{color:var(--sky)}
-.social{display:flex;gap:10px;flex-wrap:wrap}.social a{border:1px solid #2f4a80;border-radius:8px;padding:8px 14px;font-size:14px}
-form{background:#fff;color:var(--ink);border-radius:16px;padding:26px;display:grid;gap:12px}
-input[type=text],input[type=email],textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:9px}
-.cks{display:flex;flex-wrap:wrap;gap:8px}.ck{cursor:pointer}.ck input{position:absolute;opacity:0}
-.ck span{display:block;border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-size:13px}
-.ck input:checked+span{background:var(--blue);border-color:var(--blue);color:#fff}.ck input:focus-visible+span{outline:2px solid var(--blue);outline-offset:2px}
-#msg{font-size:14px;font-weight:600}
-footer{background:#071024;color:#94a3b8;text-align:center;padding:22px;font-size:14px}
-.wa{position:fixed;right:18px;bottom:18px;width:56px;height:56px;z-index:9}.wa img{width:100%}
-@media(max-width:900px){.hg,.two{grid-template-columns:1fr}.g3{grid-template-columns:repeat(2,1fr)}.links{grid-template-columns:repeat(2,1fr)}.photo{order:-1}}
-@media(max-width:600px){.g2,.g3,.links{grid-template-columns:1fr}.main{grid-column:auto}.stats{grid-template-columns:repeat(2,1fr)}.menu{gap:14px;font-size:13px;padding-bottom:10px}section{padding:54px 0}}
-</style>
-</head>
-<body>
-<nav><div class="w"><a class="logo" href="#top">Muhammad <b>Salman</b></a><div class="menu"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></div></nav>
-
-<header class="hero" id="top"><div class="w">
-<div class="hg">
-<div>
-<span class="pill">Available for remote roles and freelance projects</span>
-<h1>Full-Stack Web Developer<em>PHP, Laravel & WordPress</em></h1>
-<p>I build web applications, SaaS products and online stores for businesses and agencies. Founder of Patrolix, a security guard management platform.</p>
-<div class="btns"><a class="btn b1" href="#contact">Hire me</a><a class="btn b2" href="#projects">View my work</a><a class="btn b2" href="assets/images/mcv.pdf" download="Muhammad-Sulaiman-CV.pdf">Download CV</a></div>
-</div>
-<div class="photo"><img src="assets/images/profile.png" alt="Muhammad Salman"></div>
-</div>
-<div class="stats"><div><b>5+</b><span>Years of experience</span></div><div><b>30+</b><span>Happy clients</span></div><div><b>20+</b><span>Projects completed</span></div><div><b>7+</b><span>International projects</span></div></div>
-</div></header>
-
-<section id="about"><div class="w"><span class="k">About me</span><h2>Front-end to back-end, delivered properly</h2>
-<div class="two"><div>
-<p>I am a full-stack web developer with a Master's degree in Computer Science and 5+ years of hands-on experience. I work with HTML, CSS, Bootstrap, JavaScript, jQuery, AJAX, PHP, MySQL, WordPress, Laravel and CodeIgniter.</p>
-<p>I have worked with experienced developers and cross-functional teams on large and complex projects for corporate clients, and completed many projects on freelancing platforms with positive feedback and high ratings.</p>
-<p>My focus is clean, efficient code and websites that are user-friendly and mobile-responsive. I design and build web applications, backend logic, database structures and dynamic user interfaces.</p>
-<p>In WordPress and WooCommerce I build custom websites and plugins, custom product types, checkout processes, dynamic pricing rules and payment gateway integrations, using WooCommerce hooks, filters and ACF.</p>
-</div>
-<div class="box"><h3>How I work</h3><ul>
-<li><strong>Mobile-first</strong>, responsive design</li><li>Cross-browser testing and debugging</li><li>Pixel-perfect implementation</li><li>Teamwork across design and development</li><li>Clear communication and on-time delivery</li><li>Continuous learning and improvement</li></ul></div>
-</div></div></section>
-
-<section id="skills" class="alt"><div class="w"><span class="k">Skills</span><h2>Programming languages and tools</h2><div class="g2"><div class="box"><h3>Backend</h3><div class="chips"><i>PHP</i><i>Laravel</i><i>CodeIgniter</i><i>MySQL</i><i>REST APIs</i></div></div><div class="box"><h3>WordPress & E-commerce</h3><div class="chips"><i>WordPress</i><i>WooCommerce</i><i>Custom plugins</i><i>Custom themes</i><i>ACF</i><i>Elementor</i><i>Figma to WordPress</i></div></div><div class="box"><h3>Frontend</h3><div class="chips"><i>HTML5</i><i>CSS3</i><i>Bootstrap 5</i><i>JavaScript</i><i>jQuery</i><i>AJAX</i></div></div><div class="box"><h3>Payments & Integrations</h3><div class="chips"><i>Stripe</i><i>PayPal</i><i>Octo</i><i>CRM systems</i><i>Inventory tools</i></div></div></div></div></section>
-
-<section id="experience"><div class="w"><span class="k">Experience</span><h2>Work experience</h2>
-<div class="job"><h3>Founder & Full-Stack Developer, Patrolix</h3><div class="when">Self-employed · 2026 to present</div><ul><li>Building a Laravel SaaS for security guard companies with a company panel, guard web app and client portal.</li></ul></div>
-<div class="job"><h3>Senior Web Developer, CZONE Software Development</h3><div class="when">2021 to present</div><ul>
-<li>Deliver large and complex web solutions for corporate clients with experienced developers and cross-functional teams.</li>
-<li>Handle front-end and back-end development, from UI implementation to database design and server-side logic.</li>
-<li>Build custom WordPress and WooCommerce functionality, plugins and REST API integrations.</li>
-<li>Write clean, optimized and maintainable code for mobile-responsive, high-performance applications.</li></ul></div>
-<div class="job"><h3>Freelance Web Developer, Fiverr Level 2 Seller</h3><div class="when">2023 to present</div><ul>
-<li>Complete web projects for international clients with positive feedback and high ratings.</li>
-<li>Manage several projects at once with clear communication and on-time milestones.</li>
-<li>Adapt quickly to different requirements, technologies and industry standards.</li></ul>
-<p style="margin-top:12px"><a class="more" href="https://www.fiverr.com/hussainanwar933/" target="_blank" rel="noopener">View my Fiverr profile and reviews →</a></p></div>
-<div class="job"><h3>Education: The Islamia University of Bahawalpur</h3><div class="when">Master of Computer Science, 2019 to 2021</div></div>
-</div></section>
-
-<section id="projects" class="alt"><div class="w"><span class="k">Portfolio</span><h2>Featured projects</h2><div class="g3"><article class="card main"><a href="https://getpatrolix.com" target="_blank" rel="noopener"><img src="assets/images/p-patrolix.jpg" alt="Patrolix website" loading="lazy"></a><div class="cb"><span class="tag">My own SaaS · Laravel</span><h3>Patrolix</h3><p>Security guard management platform: duty rosters, GPS attendance, QR patrols, incident reports, payroll, client invoicing and a client portal.</p><a class="more" href="https://getpatrolix.com" target="_blank" rel="noopener">Visit website →</a></div></article><article class="card"><a href="https://irietrip.com" target="_blank" rel="noopener"><img src="assets/images/p-irietrip.jpg" alt="IrieTrip website" loading="lazy"></a><div class="cb"><span class="tag">Travel marketplace</span><h3>IrieTrip</h3><p>Caribbean marketplace where visitors discover and book stays and local experiences, and hosts list what they offer.</p><a class="more" href="https://irietrip.com" target="_blank" rel="noopener">Visit website →</a></div></article><article class="card"><a href="https://www.vincycart.com" target="_blank" rel="noopener"><img src="assets/images/p-vincycart.jpg" alt="VincyCart website" loading="lazy"></a><div class="cb"><span class="tag">E-commerce · PHP, Laravel</span><h3>VincyCart</h3><p>Same-day grocery delivery in St Vincent, with cart requests to family abroad, USD/XCD pricing and order tracking.</p><a class="more" href="https://www.vincycart.com" target="_blank" rel="noopener">Visit website →</a></div></article><article class="card"><a href="https://kiraamlearning.com" target="_blank" rel="noopener"><img src="assets/images/p-kiraam.jpg" alt="Kiraam Learning website" loading="lazy"></a><div class="cb"><span class="tag">Education platform</span><h3>Kiraam Learning</h3><p>Community for teachers, students, parents and organisations with an educational feed and tutor directory.</p><a class="more" href="https://kiraamlearning.com" target="_blank" rel="noopener">Visit website →</a></div></article><article class="card"><a href="https://calleochonews.com" target="_blank" rel="noopener"><img src="assets/images/p-calleocho.jpg" alt="Calle Ocho News website" loading="lazy"></a><div class="cb"><span class="tag">News · WordPress</span><h3>Calle Ocho News</h3><p>Bilingual English and Spanish news website covering Miami-Dade news, culture and community.</p><a class="more" href="https://calleochonews.com" target="_blank" rel="noopener">Visit website →</a></div></article><article class="card"><a href="https://toolhubpk.com" target="_blank" rel="noopener"><img src="assets/images/p-toolhub.jpg" alt="ToolHub website" loading="lazy"></a><div class="cb"><span class="tag">My own website</span><h3>ToolHub</h3><p>260+ free online tools and calculators. No sign-up, and most tools run in the browser.</p><a class="more" href="https://toolhubpk.com" target="_blank" rel="noopener">Visit website →</a></div></article><article class="card"><a href="https://caballoria-graphics.com" target="_blank" rel="noopener"><img src="assets/images/p-caballoria.jpg" alt="Caballoria Graphics website" loading="lazy"></a><div class="cb"><span class="tag">Web studio website</span><h3>Caballoria Graphics</h3><p>Multilingual site for a studio serving equestrian businesses, with plans, booking solutions and online payments.</p><a class="more" href="https://caballoria-graphics.com" target="_blank" rel="noopener">Visit website →</a></div></article><article class="card"><a href="https://www.eventz.ae" target="_blank" rel="noopener"><img src="assets/images/p-eventz.jpg" alt="Eventz.ae website" loading="lazy"></a><div class="cb"><span class="tag">Business website</span><h3>Eventz.ae</h3><p>Event photography and videography company website for Dubai and the UAE.</p><a class="more" href="https://www.eventz.ae" target="_blank" rel="noopener">Visit website →</a></div></article></div>
-<h2 style="font-size:24px;margin:46px 0 18px">More websites I have worked on</h2><div class="links"><a href="https://casini-cavalli.com/" target="_blank" rel="noopener">Casini Cavalli<span>↗</span></a><a href="https://www.imcopetroleum.com/" target="_blank" rel="noopener">IMCO Petroleum<span>↗</span></a><a href="https://togetherwesucceed.co.uk/" target="_blank" rel="noopener">Job Together<span>↗</span></a><a href="http://titanlandscapeimprovement.com/" target="_blank" rel="noopener">Titan Landscape<span>↗</span></a><a href="https://speakerlist.org/" target="_blank" rel="noopener">Speakerlist<span>↗</span></a><a href="https://travelguidehajjandumrah.com/" target="_blank" rel="noopener">Travel Guide Hajj and Umrah<span>↗</span></a><a href="https://actorsandextras.com/" target="_blank" rel="noopener">Actors and Extras<span>↗</span></a><a href="https://ouican.ca/" target="_blank" rel="noopener">Oui Canada<span>↗</span></a><a href="https://www.qoqet.com/" target="_blank" rel="noopener">Qoqet<span>↗</span></a><a href="https://www.betriebseinrichtung.de/" target="_blank" rel="noopener">Betriebseinrichtung<span>↗</span></a><a href="https://draftpics.ca/" target="_blank" rel="noopener">Draftpics<span>↗</span></a></div></div></section>
-
-<section id="contact" class="contact"><div class="w"><div class="two">
-<div><span class="k">Contact</span><h2>Let's work together</h2><p>Hiring a developer, or need extra hands for your agency? Tell me about your project.</p>
-<ul><li>Email: <a href="mailto:salmndev@gmail.com">salmndev@gmail.com</a></li><li>Phone: <a href="tel:+923051514904">+92 305 1514904</a></li><li>Location: Rahim Yar Khan, Punjab, Pakistan</li></ul>
-<div class="social"><a href="https://www.linkedin.com/in/slmandev" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/slmandev" target="_blank" rel="noopener">GitHub</a><a href="https://www.fiverr.com/hussainanwar933/" target="_blank" rel="noopener">Fiverr</a><a href="https://twitter.com/mr_salman19" target="_blank" rel="noopener">Twitter</a><a href="https://www.facebook.com/muhammadsulaiman.sulaiman.9803" target="_blank" rel="noopener">Facebook</a></div></div>
-<form id="custom-form" action="https://formspree.io/f/xqeaqdno" method="post">
+:root{--bg:#0a0a0c;--card:#121216;--line:#26252a;--txt:#f3efe7;--mute:#a29e96;--g:#d4af6a;--g2:#f1dcab}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--txt);font:16px/1.7 Manrope,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.1}
+.w{max-width:1160px;margin:auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:9;background:rgba(10,10,12,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:72px}
+.logo{font:600 25px 'Cormorant Garamond',serif}.logo b{color:var(--g)}
+.menu{display:flex;gap:30px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}.menu a:hover{color:var(--g2)}
+.hero{position:relative;padding:96px 0 0;background:radial-gradient(700px 500px at 82% 20%,rgba(212,175,106,.14),transparent 70%)}
+.hg{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center}
+.pill{display:inline-flex;gap:10px;align-items:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:7px 16px}
+.pill:before{content:"";width:7px;height:7px;border-radius:50%;background:#4ade80;box-shadow:0 0 10px #4ade80}
+h1{font-size:clamp(48px,7.4vw,92px);margin:26px 0 20px;letter-spacing:-.01em}
+h1 em{display:block;font-weight:500;background:linear-gradient(100deg,#b8904c,var(--g2),#b8904c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mute);max-width:560px;font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-block;padding:14px 28px;border-radius:99px;border:1px solid var(--line);font:600 14px Manrope,sans-serif;cursor:pointer;background:none;color:var(--txt);transition:.25s}
+.btn:hover{border-color:var(--g);transform:translateY(-2px)}.btn.gold{background:linear-gradient(100deg,#c49b55,var(--g2));color:#17120a;border-color:transparent}
+.frame{justify-self:center;width:min(380px,76vw);aspect-ratio:1;border-radius:50%;padding:5px;background:linear-gradient(140deg,#f1dcab,#6d5a37 45%,#c49b55);box-shadow:0 0 0 14px rgba(212,175,106,.06),0 30px 80px rgba(0,0,0,.6)}
+.frame div{height:100%;border-radius:50%;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;background:radial-gradient(circle at 50% 30%,#3a2f1d,#141216 75%);border:6px solid var(--bg)}
+.frame img{width:94%;display:block;filter:saturate(.82) contrast(1.04)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-block:1px solid var(--line)}
+.stats div{padding:30px 12px;text-align:center;border-left:1px solid var(--line)}.stats div:first-child{border:0}
+.stats b{display:block;font:600 46px/1 'Cormorant Garamond',serif;color:var(--g2)}.stats span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+section{padding:110px 0}.sh{margin-bottom:54px}
+.k{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--g)}
+h2{font-size:clamp(36px,5vw,58px);margin-top:10px;max-width:720px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:64px}.two p{color:var(--mute);margin-bottom:16px}
+.two p.lead{font:500 28px/1.4 'Cormorant Garamond',serif;color:var(--txt)}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sv{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px 24px;transition:.3s}.sv:hover{border-color:#7a6440;transform:translateY(-6px)}
+.sv em{font:italic 22px 'Cormorant Garamond',serif;color:var(--g)}.sv h3{font-size:25px;margin:30px 0 12px}.sv p{font-size:14px;color:var(--mute)}
+.p{display:grid;grid-template-columns:1.25fr 1fr;gap:54px;align-items:center;margin-bottom:84px}
+.p:nth-child(even) .shot{order:2}
+.shot{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.shot i{display:block;height:30px;border-bottom:1px solid var(--line);background:radial-gradient(circle,#55524c 4px,transparent 5px) 8px 50%/16px 10px no-repeat,radial-gradient(circle,#55524c 4px,transparent 5px) 24px 50%/16px 10px no-repeat,radial-gradient(circle,#55524c 4px,transparent 5px) 40px 50%/16px 10px no-repeat}
+.shot img{width:100%;display:block;transition:.6s}.shot:hover img{transform:scale(1.04)}
+.tag{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--g)}.pt h3{font-size:40px;margin:8px 0 14px}.pt p{color:var(--mute);margin-bottom:22px}
+.go{font-weight:600;font-size:14px;color:var(--g2)}.go b{display:inline-block;transition:.25s}.go:hover b{transform:translate(3px,-3px)}
+.more{display:grid;grid-template-columns:repeat(3,1fr);column-gap:36px}
+.more a{display:flex;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line)}.more a:hover{color:var(--g2);border-color:var(--g)}
+.row{display:grid;grid-template-columns:1fr 2fr;gap:24px;padding:30px 0;border-top:1px solid var(--line)}.row h3{font-size:28px}.row p{color:var(--mute)}
+.job{display:grid;grid-template-columns:1fr 2fr;gap:24px;padding:34px 0;border-top:1px solid var(--line)}.job time{color:var(--mute);font-size:14px}
+.job h3{font-size:30px}.job h4{font-weight:600;color:var(--g);font-size:14px;margin:6px 0 10px}.job p{color:var(--mute)}
+.contact{border-top:1px solid var(--line);background:radial-gradient(800px 500px at 10% 100%,rgba(212,175,106,.12),transparent 70%)}
+.contact p{color:var(--mute);margin-top:18px}.contact ul{list-style:none;margin:30px 0}.contact li{padding:14px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.social{display:flex;flex-wrap:wrap;gap:10px}.social a{border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-size:13px}.social a:hover{border-color:var(--g)}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:32px;display:grid;gap:14px;align-content:start}
+input[type=text],input[type=email],textarea{width:100%;font:inherit;color:var(--txt);background:#0c0c0f;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+input:focus,textarea:focus{outline:1px solid var(--g);border-color:var(--g)}
+.cks{display:flex;flex-wrap:wrap;gap:8px}.ck{cursor:pointer}.ck input{position:absolute;opacity:0}.ck span{display:block;border:1px solid var(--line);border-radius:99px;padding:6px 13px;font-size:12px;color:var(--mute)}
+.ck input:checked+span{background:var(--g);color:#17120a;border-color:var(--g)}.ck input:focus-visible+span{outline:2px solid var(--g2)}
+#msg{font-size:14px;color:var(--g2)}
+footer{border-top:1px solid var(--line);padding:30px;text-align:center;color:var(--mute);font-size:13px}
+.wa{position:fixed;right:18px;bottom:18px;width:52px;z-index:9}.wa img{width:100%;display:block}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.js .rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:920px){.hg,.two,.p{grid-template-columns:1fr;gap:30px}.p:nth-child(even) .shot{order:0}.g4{grid-template-columns:1fr 1fr}.more{grid-template-columns:1fr 1fr}.frame{order:-1}}
+@media(max-width:620px){.menu{display:none}.hero{padding-top:44px}.hg>*{min-width:0}section{padding:72px 0}.g4,.more,.row,.job{grid-template-columns:1fr;gap:8px}.stats{grid-template-columns:1fr 1fr;margin-top:52px}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}.p{margin-bottom:58px}}
+</style></head><body>
+<nav><div class="w"><a class="logo" href="#top">Muhammad <b>Salman</b></a><div class="menu"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+<header class="hero" id="top"><div class="w"><div class="hg"><div><span class="pill">Available for remote & freelance work</span>
+<h1>Full-Stack <em>Web Developer</em></h1><p>PHP, Laravel and WordPress. I build web applications, SaaS products and online stores for businesses and agencies. Founder of Patrolix, a security guard management platform.</p>
+<div class="btns"><a class="btn gold" href="#contact">Hire me</a><a class="btn" href="#work">View my work</a><a class="btn" href="assets/images/mcv.pdf" download="Muhammad-Sulaiman-CV.pdf">Download CV</a></div></div>
+<div class="frame"><div><img src="assets/images/profile.png" alt="Muhammad Salman"></div></div></div>
+<div class="stats"><div><b>5+</b><span>Years</span></div><div><b>30+</b><span>Happy clients</span></div><div><b>20+</b><span>Projects</span></div><div><b>7+</b><span>International</span></div></div></div></header>
+<section id="about"><div class="w"><header class="sh rv"><span class="k">01 — About</span><h2>Front-end to back-end, delivered properly</h2></header><div class="two rv"><p class="lead">A full-stack developer with a Master's degree in Computer Science and 5+ years of hands-on experience.</p><div><p>I design and build web applications, backend logic, database structures and dynamic user interfaces, with clean code and mobile-responsive layouts.</p><p>I have worked with experienced cross-functional teams on large projects for corporate clients, and completed many projects on freelancing platforms with positive feedback and high ratings.</p></div></div></div></section>
+<section id="services" style="padding-top:0"><div class="w"><header class="sh rv"><span class="k">02 — Services</span><h2>What I can do for you</h2></header><div class="g4"><div class="sv rv"><em>01</em><h3>SaaS & web applications</h3><p>Laravel and PHP systems with dashboards, roles, database design and REST APIs.</p></div><div class="sv rv"><em>02</em><h3>WordPress & WooCommerce</h3><p>Custom themes and plugins, checkout flows, dynamic pricing and ACF builds.</p></div><div class="sv rv"><em>03</em><h3>Payment integrations</h3><p>Stripe, PayPal and Octo gateways wired into stores and platforms.</p></div><div class="sv rv"><em>04</em><h3>Figma to website</h3><p>Pixel-accurate, responsive builds from your design files.</p></div></div><div style="margin-top:80px"><div class="row rv"><h3>Backend</h3><p>PHP · Laravel · CodeIgniter · MySQL · REST APIs</p></div><div class="row rv"><h3>WordPress & commerce</h3><p>WordPress · WooCommerce · Custom plugins & themes · ACF · Elementor</p></div><div class="row rv"><h3>Frontend</h3><p>HTML5 · CSS3 · Bootstrap 5 · JavaScript · jQuery · AJAX</p></div><div class="row rv"><h3>Payments & systems</h3><p>Stripe · PayPal · Octo · CRM · Inventory tools</p></div></div></div></section>
+<section id="work"><div class="w"><header class="sh rv"><span class="k">03 — Selected work</span><h2>Products and platforms, live on the web</h2></header><div><article class="p rv"><a class="shot" href="https://getpatrolix.com" target="_blank" rel="noopener"><i></i><img src="assets/images/p-patrolix.jpg" alt="Patrolix website" loading="lazy"></a><div class="pt"><span class="tag">My own SaaS · Laravel</span><h3>Patrolix</h3><p>Security guard management platform: duty rosters, GPS attendance, QR patrols, incident reports, payroll, client invoicing and a client portal.</p><a class="go" href="https://getpatrolix.com" target="_blank" rel="noopener">Visit website <b>↗</b></a></div></article><article class="p rv"><a class="shot" href="https://irietrip.com" target="_blank" rel="noopener"><i></i><img src="assets/images/p-irietrip.jpg" alt="IrieTrip website" loading="lazy"></a><div class="pt"><span class="tag">Travel marketplace</span><h3>IrieTrip</h3><p>Caribbean marketplace where visitors discover and book stays and local experiences, and hosts list what they offer.</p><a class="go" href="https://irietrip.com" target="_blank" rel="noopener">Visit website <b>↗</b></a></div></article><article class="p rv"><a class="shot" href="https://www.vincycart.com" target="_blank" rel="noopener"><i></i><img src="assets/images/p-vincycart.jpg" alt="VincyCart website" loading="lazy"></a><div class="pt"><span class="tag">E-commerce · PHP, Laravel</span><h3>VincyCart</h3><p>Same-day grocery delivery in St Vincent, with cart requests to family abroad, USD/XCD pricing and order tracking.</p><a class="go" href="https://www.vincycart.com" target="_blank" rel="noopener">Visit website <b>↗</b></a></div></article><article class="p rv"><a class="shot" href="https://kiraamlearning.com" target="_blank" rel="noopener"><i></i><img src="assets/images/p-kiraam.jpg" alt="Kiraam Learning website" loading="lazy"></a><div class="pt"><span class="tag">Education platform</span><h3>Kiraam Learning</h3><p>Community for teachers, students, parents and organisations with an educational feed and tutor directory.</p><a class="go" href="https://kiraamlearning.com" target="_blank" rel="noopener">Visit website <b>↗</b></a></div></article><article class="p rv"><a class="shot" href="https://calleochonews.com" target="_blank" rel="noopener"><i></i><img src="assets/images/p-calleocho.jpg" alt="Calle Ocho News website" loading="lazy"></a><div class="pt"><span class="tag">News · WordPress</span><h3>Calle Ocho News</h3><p>Bilingual English and Spanish news website covering Miami-Dade news, culture and community.</p><a class="go" href="https://calleochonews.com" target="_blank" rel="noopener">Visit website <b>↗</b></a></div></article><article class="p rv"><a class="shot" href="https://toolhubpk.com" target="_blank" rel="noopener"><i></i><img src="assets/images/p-toolhub.jpg" alt="ToolHub website" loading="lazy"></a><div class="pt"><span class="tag">My own website</span><h3>ToolHub</h3><p>260+ free online tools and calculators. No sign-up, and most tools run in the browser.</p><a class="go" href="https://toolhubpk.com" target="_blank" rel="noopener">Visit website <b>↗</b></a></div></article><article class="p rv"><a class="shot" href="https://caballoria-graphics.com" target="_blank" rel="noopener"><i></i><img src="assets/images/p-caballoria.jpg" alt="Caballoria Graphics website" loading="lazy"></a><div class="pt"><span class="tag">Web studio website</span><h3>Caballoria Graphics</h3><p>Multilingual site for a studio serving equestrian businesses, with plans, booking solutions and online payments.</p><a class="go" href="https://caballoria-graphics.com" target="_blank" rel="noopener">Visit website <b>↗</b></a></div></article><article class="p rv"><a class="shot" href="https://www.eventz.ae" target="_blank" rel="noopener"><i></i><img src="assets/images/p-eventz.jpg" alt="Eventz.ae website" loading="lazy"></a><div class="pt"><span class="tag">Business website</span><h3>Eventz.ae</h3><p>Event photography and videography company website for Dubai and the UAE.</p><a class="go" href="https://www.eventz.ae" target="_blank" rel="noopener">Visit website <b>↗</b></a></div></article></div><header class="sh rv"><span class="k">+ — More</span><h2>Other websites I have worked on</h2></header><div class="more rv"><a href="https://casini-cavalli.com/" target="_blank" rel="noopener"><span>Casini Cavalli</span><b>↗</b></a><a href="https://www.imcopetroleum.com/" target="_blank" rel="noopener"><span>IMCO Petroleum</span><b>↗</b></a><a href="https://togetherwesucceed.co.uk/" target="_blank" rel="noopener"><span>Job Together</span><b>↗</b></a><a href="http://titanlandscapeimprovement.com/" target="_blank" rel="noopener"><span>Titan Landscape</span><b>↗</b></a><a href="https://speakerlist.org/" target="_blank" rel="noopener"><span>Speakerlist</span><b>↗</b></a><a href="https://travelguidehajjandumrah.com/" target="_blank" rel="noopener"><span>Travel Guide Hajj and Umrah</span><b>↗</b></a><a href="https://actorsandextras.com/" target="_blank" rel="noopener"><span>Actors and Extras</span><b>↗</b></a><a href="https://ouican.ca/" target="_blank" rel="noopener"><span>Oui Canada</span><b>↗</b></a><a href="https://www.qoqet.com/" target="_blank" rel="noopener"><span>Qoqet</span><b>↗</b></a><a href="https://www.betriebseinrichtung.de/" target="_blank" rel="noopener"><span>Betriebseinrichtung</span><b>↗</b></a><a href="https://draftpics.ca/" target="_blank" rel="noopener"><span>Draftpics</span><b>↗</b></a></div></div></section>
+<section id="experience"><div class="w"><header class="sh rv"><span class="k">04 — Experience</span><h2>Where I have worked</h2></header><div class="job rv"><time>2026 — Present</time><div><h3>Founder & Full-Stack Developer</h3><h4>Patrolix</h4><p>Building a Laravel SaaS for security guard companies with a company panel, guard web app and client portal.</p></div></div><div class="job rv"><time>2021 — Present</time><div><h3>Senior Web Developer</h3><h4>CZONE Software Development</h4><p>Front-end and back-end delivery for corporate clients: UI, database design, server-side logic, custom WordPress/WooCommerce functionality and API integrations.</p></div></div><div class="job rv"><time>2023 — Present</time><div><h3>Freelance Web Developer · Level 2 Seller</h3><h4>Fiverr</h4><p>Web projects for international clients, several at once, with clear communication and on-time milestones. <a class="go" href="https://www.fiverr.com/hussainanwar933/" target="_blank" rel="noopener">See reviews <b>↗</b></a></p></div></div><div class="job rv"><time>2019 — 2021</time><div><h3>Master of Computer Science</h3><h4>The Islamia University of Bahawalpur</h4><p></p></div></div></div></section>
+<section id="contact" class="contact"><div class="w two"><div class="rv"><span class="k">05 — Contact</span><h2>Let's build something exceptional</h2><p>Hiring a developer, or need extra hands for your agency? Tell me about your project.</p>
+<ul><li><a href="mailto:salmndev@gmail.com">salmndev@gmail.com</a></li><li><a href="tel:+923051514904">+92 305 1514904</a></li><li>Rahim Yar Khan, Punjab, Pakistan</li></ul>
+<div class="social"><a href="https://www.linkedin.com/in/slmandev" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/slmandev" target="_blank" rel="noopener">GitHub</a><a href="https://www.fiverr.com/hussainanwar933/" target="_blank" rel="noopener">Fiverr</a><a href="https://twitter.com/mr_salman19" target="_blank" rel="noopener">Twitter</a><a href="https://www.facebook.com/muhammadsulaiman.sulaiman.9803" target="_blank" rel="noopener">Facebook</a></div></div><form id="custom-form" action="https://formspree.io/f/xqeaqdno" method="post">
 <input type="text" name="name" placeholder="Your name" aria-label="Your name" required>
 <input type="email" name="email" placeholder="Email address" aria-label="Email address" required>
 <div><strong style="font-size:14px">Website type</strong><div class="cks" style="margin-top:8px"><label class="ck"><input type="checkbox" name="project_type[]" value="Business"><span>Business</span></label><label class="ck"><input type="checkbox" name="project_type[]" value="E-commerce"><span>E-commerce</span></label><label class="ck"><input type="checkbox" name="project_type[]" value="Real Estate"><span>Real Estate</span></label><label class="ck"><input type="checkbox" name="project_type[]" value="Membership"><span>Membership</span></label><label class="ck"><input type="checkbox" name="project_type[]" value="Booking"><span>Booking</span></label><label class="ck"><input type="checkbox" name="project_type[]" value="Landing Pages"><span>Landing Pages</span></label><label class="ck"><input type="checkbox" name="project_type[]" value="Traveling"><span>Traveling</span></label><label class="ck"><input type="checkbox" name="project_type[]" value="Educational"><span>Educational</span></label><label class="ck"><input type="checkbox" name="project_type[]" value="Blogging"><span>Blogging</span></label><label class="ck"><input type="checkbox" name="project_type[]" value="News, Magazine"><span>News, Magazine</span></label><label class="ck"><input type="checkbox" name="project_type[]" value="Non-Profit"><span>Non-Profit</span></label><label class="ck"><input type="checkbox" name="project_type[]" value="Portfolio"><span>Portfolio</span></label></div></div>
 <textarea name="message" rows="4" placeholder="Tell me about the project" aria-label="Message" required></textarea>
-<button class="btn b1" type="submit">Send message</button><div id="msg" role="status"></div>
-</form></div></div></section>
-
+<button class="btn gold" type="submit">Send message</button><div id="msg" role="status"></div>
+</form></div></section>
 <footer>© <span id="y">2026</span> Muhammad Salman. All rights reserved.</footer>
 <a class="wa" href="https://wa.me/923051514904?text=Hello%20I%20have%20a%20question%20about%20your%20services" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="assets/images/whatsapp.png" alt="WhatsApp"></a>
 <script>
@@ -139,5 +95,5 @@ try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Ac
 if(!r.ok)throw 0;f.reset();m.textContent='Thank you! Your message has been sent.';}
 catch(_){m.textContent='Could not send. Please email salmndev@gmail.com.';}});
 </script>
-</body>
-</html>
+<script>if('IntersectionObserver' in window){document.documentElement.classList.add('js');const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}}),{threshold:.05});document.querySelectorAll('.rv').forEach(e=>o.observe(e))}</script>
+</body></html>
