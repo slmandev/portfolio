@@ -65,8 +65,17 @@ footer{border-top:1px solid var(--line);padding:30px;text-align:center;color:var
 @media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 @media(max-width:920px){.hg,.two,.p{grid-template-columns:1fr;gap:30px}.p:nth-child(even) .shot{order:0}.g4{grid-template-columns:1fr 1fr}.more{grid-template-columns:1fr 1fr}.frame{order:-1}}
 @media(max-width:620px){.menu{display:none}.hero{padding-top:44px}.hg>*{min-width:0}section{padding:72px 0}.g4,.more,.row,.job{grid-template-columns:1fr;gap:8px}.stats{grid-template-columns:1fr 1fr;margin-top:52px}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}.p{margin-bottom:58px}}
+.tog,.oc,.ov{display:none}
+@media(max-width:920px){.menu{display:none}
+.tog{display:flex;flex-direction:column;justify-content:center;gap:6px;width:44px;height:44px;background:none;border:1px solid var(--line);border-radius:12px;cursor:pointer;padding:0 11px}.tog span{height:2px;background:var(--g2);border-radius:2px}
+.ov{display:block;position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.6);opacity:0;visibility:hidden;transition:.3s}
+.oc{display:flex;flex-direction:column;position:fixed;top:0;right:0;bottom:0;z-index:21;width:min(300px,82vw);padding:18px 24px;overflow-y:auto;background:var(--card);border-left:1px solid var(--line);transform:translateX(100%);visibility:hidden;transition:transform .3s,visibility .3s}
+.oc a{padding:15px 0;border-bottom:1px solid var(--line);font:600 24px 'Cormorant Garamond',serif}.oc button{align-self:flex-end;width:44px;height:44px;background:none;border:1px solid var(--line);border-radius:12px;color:var(--g2);font-size:24px;cursor:pointer}
+.oc .btn{margin-top:24px;text-align:center;font:700 14px Manrope,sans-serif;border:0}
+body.open{overflow:hidden}body.open .ov{opacity:1;visibility:visible}body.open .oc{transform:none;visibility:visible}}
 </style></head><body>
-<nav><div class="w"><a class="logo" href="#top">Muhammad <b>Salman</b></a><div class="menu"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="w"><a class="logo" href="#top">Muhammad <b>Salman</b></a><div class="menu"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div><button class="tog" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="oc"><span></span><span></span><span></span></button></div></nav>
+<div class="ov"></div><aside class="oc" id="oc" aria-label="Menu"><button type="button" aria-label="Close menu">×</button><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a class="btn gold" href="#contact">Hire me</a></aside>
 <header class="hero" id="top"><div class="w"><div class="hg"><div><span class="pill">Available for remote & freelance work</span>
 <h1>Full-Stack <em>Web Developer</em></h1><p>PHP, Laravel and WordPress. I build web applications, SaaS products and online stores for businesses and agencies. Founder of Patrolix, a security guard management platform.</p>
 <div class="btns"><a class="btn gold" href="#contact">Hire me</a><a class="btn" href="#work">View my work</a><a class="btn" href="assets/images/mcv.pdf" download="Muhammad-Sulaiman-CV.pdf">Download CV</a></div></div>
@@ -96,4 +105,5 @@ if(!r.ok)throw 0;f.reset();m.textContent='Thank you! Your message has been sent.
 catch(_){m.textContent='Could not send. Please email salmndev@gmail.com.';}});
 </script>
 <script>if('IntersectionObserver' in window){document.documentElement.classList.add('js');const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}}),{threshold:.05});document.querySelectorAll('.rv').forEach(e=>o.observe(e))}</script>
+<script>(()=>{const b=document.body,t=document.querySelector('.tog'),set=o=>{b.classList.toggle('open',o);t.setAttribute('aria-expanded',o)};t.onclick=()=>set(true);document.querySelectorAll('.ov,.oc button,.oc a').forEach(e=>e.addEventListener('click',()=>set(false)));addEventListener('keydown',e=>e.key==='Escape'&&set(false));matchMedia('(min-width:921px)').addEventListener('change',()=>set(false))})()</script>
 </body></html>
